@@ -165,3 +165,5 @@ npm run dev
 
 - Java/Spring 코드는 탭 인덴트, 프론트엔드 코드는 2칸 스페이스 + Prettier(semi 없음, single quote, 100자) 규칙을 사용합니다.
 - VS Code 에서 Java 는 `Language Support for Java`(Red Hat), JS/React 는 ESLint + Prettier 확장 사용을 권장합니다.
+
+
