@@ -45,7 +45,6 @@ npm run format
 ## 문서
 
 프로젝트 전체 구조와 동작 흐름은 상위 폴더의 문서를 참고하세요.
-
 - [../doc/README.md](../doc/README.md) — 문서 인덱스
 - [../doc/04-frontend.md](../doc/04-frontend.md) — 프론트엔드 구조/상태/설정 상세
 - [../doc/05-api.md](../doc/05-api.md) — API 명세
