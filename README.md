@@ -45,24 +45,6 @@ godsse/
 
 | [doc/study/README.md](./doc/study/README.md)                 | 학습 노트 인덱스 (백엔드·Java·Spring·CS)         |
 
-## 사전 요구사항
-
-| 도구    | 버전                      | 확인 명령       |
-| ------- | ------------------------- | --------------- |
-| Node.js | 20.19+ 또는 22.12+        | `node -v`       |
-| JDK     | 17 (Spring Boot 4 기준)   | `java -version` |
-| Maven   | 설치 불필요 (`mvnw` 사용) | -               |
-
-JDK 가 없다면 아래 중 하나로 설치합니다.
-
-```powershell
-# winget 사용
-winget install EclipseAdoptium.Temurin.17.JDK
-
-# 또는 https://adoptium.net/temurin/releases/?version=17 에서 수동 설치
-```
-
-설치 후 새 터미널에서 `java -version` 이 17.x 로 표시되는지 확인하세요. (필요 시 `JAVA_HOME` 을 JDK 경로로 지정)
 
 ## 백엔드 실행 (http://localhost:8080)
 
